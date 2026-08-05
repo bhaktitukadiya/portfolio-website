@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bhakti Tukadiya - BCA 5th Semester Student & Web/Software Developer Portfolio. Skilled in C, C++, C#, Java, PHP, HTML5, CSS3, JS, DS, MySQL, SQL*Plus, and learning Python, Advanced Java J2EE, ASP.NET.">
+    <meta name="keywords" content="Bhakti Tukadiya, BCA Student, BCA 5th Sem, C, C++, C#, Java, PHP, HTML5, CSS3, JavaScript, Data Structures, MySQL, SQL*Plus, Python, J2EE, ASP.NET">
+    <meta name="author" content="Bhakti Tukadiya">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Bhakti Tukadiya — BCA 5th Semester Student & Software Developer">
+    <meta property="og:description" content="Portfolio of Bhakti Tukadiya showcasing completed skills in C, C++, C#, Java, PHP, Web Tech, DS, MySQL, SQL*Plus, and current learning in Python, J2EE, ASP.NET.">
+    <meta property="og:image" content="assets/avatar.jpg">
+
+    <title>Bhakti Tukadiya | BCA 5th Sem Student & Software Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Interactive Particles -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">BhaktiTukadiya</span>
+                <span class="logo-accent">.dev</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-item"><i class="fa-regular fa-user"></i> About</a>
+                <a href="#skills" class="nav-item"><i class="fa-solid fa-code"></i> Skills Matrix</a>
+                <a href="#projects" class="nav-item"><i class="fa-solid fa-laptop-code"></i> Project Showcase</a>
+                <a href="#education" class="nav-item"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+                <a href="#goals" class="nav-item"><i class="fa-solid fa-bullseye"></i> Goals</a>
+                <a href="#contact" class="nav-item"><i class="fa-regular fa-paper-plane"></i> Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher -->
+                <div class="theme-dropdown">
+                    <button class="theme-btn" id="theme-btn" aria-label="Change Theme" title="Choose Theme">
+                        <i class="fa-solid fa-palette"></i>
+                    </button>
+                    <div class="theme-menu" id="theme-menu">
+                        <button data-set-theme="dark" class="theme-option active"><i class="fa-solid fa-moon"></i> Deep Space Dark</button>
+                        <button data-set-theme="cyberpunk" class="theme-option"><i class="fa-solid fa-bolt"></i> Cyberpunk Neon</button>
+                        <button data-set-theme="emerald" class="theme-option"><i class="fa-solid fa-gem"></i> Emerald Slate</button>
+                        <button data-set-theme="gold" class="theme-option"><i class="fa-solid fa-crown"></i> Luxury Gold</button>
+                    </div>
+                </div>
+
+                <button class="btn btn-outline nav-resume-btn" id="open-resume-btn">
+                    <i class="fa-solid fa-file-arrow-down"></i> Resume
+                </button>
+
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="mobile-drawer-header">
+            <span class="logo-text">BhaktiTukadiya.dev</span>
+            <button class="close-drawer" id="close-drawer"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mobile-drawer-links">
+            <a href="#about" class="mobile-link"><i class="fa-regular fa-user"></i> About</a>
+            <a href="#skills" class="mobile-link"><i class="fa-solid fa-code"></i> Skills Matrix</a>
+            <a href="#projects" class="mobile-link"><i class="fa-solid fa-laptop-code"></i> Project Showcase</a>
+            <a href="#education" class="mobile-link"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+            <a href="#goals" class="mobile-link"><i class="fa-solid fa-bullseye"></i> Goals</a>
+            <a href="#contact" class="mobile-link"><i class="fa-regular fa-paper-plane"></i> Contact</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="status-dot pulsating"></span>
+                        <span>BCA 5th Semester Student | Open for Internships</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Bhakti Tukadiya</span>
+                    </h1>
+
+                    <div class="typing-container">
+                        <span class="typing-prefix">I am a </span>
+                        <span class="typing-text" id="typing-text"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        5th semester BCA undergrad skilled in C, C++, C#, Core Java, PHP, Web Technologies (HTML5/CSS3/JS), Data Structures, MySQL, and SQL*Plus. Currently expanding my stack in Python, Advanced Java (J2EE), and ASP.NET.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Project Showcase</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-glass">
+                            <i class="fa-solid fa-comments"></i>
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://github.com/bhaktitukadiya" target="_blank" aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/tukadiya-bhakti-8853b73a0/" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/bhakti__tukadiya/" target="_blank" aria-label="Instagram" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://x.com/bhakti_64" target="_blank" aria-label="Twitter / X" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="avatar-card-wrapper">
+                        <div class="ambient-glow"></div>
+                        <div class="avatar-card glass-card">
+                            <div class="avatar-img-container">
+                                <img src="assets/avatar.jpg" alt="Bhakti Tukadiya Developer Portrait" class="avatar-img">
+                                <div class="avatar-tag">
+                                    <i class="fa-solid fa-graduation-cap"></i> BCA 5th Semester
+                                </div>
+                            </div>
+                            <div class="avatar-info">
+                                <h3 class="avatar-name">Bhakti Tukadiya</h3>
+                                <p class="avatar-role">BCA Undergrad & Software Developer</p>
+                                <div class="location-tag">
+                                    <i class="fa-solid fa-location-dot"></i> Seeking Summer Internships
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-1 glass-card">
+                            <div class="badge-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="badge-text">
+                                <strong>11+ Completed</strong>
+                                <span>Core Tech Languages</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-2 glass-card">
+                            <div class="badge-icon green"><i class="fa-solid fa-spinner fa-spin"></i></div>
+                            <div class="badge-text">
+                                <strong>Upskilling</strong>
+                                <span>Python • J2EE • ASP.NET</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="5">0</div>
+                        <span class="stat-plus">th</span>
+                        <p class="stat-label">Semester BCA</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="11">0</div>
+                        <span class="stat-plus">+</span>
+                        <p class="stat-label">Completed Tech Languages</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="3">0</div>
+                        <span class="stat-plus"></span>
+                        <p class="stat-label">Currently Learning Techs</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-number" data-target="100">0</div>
+                        <span class="stat-plus">%</span>
+                        <p class="stat-label">Learning Commitment</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-heading"><i class="fa-solid fa-user-gear"></i> ABOUT ME</span>
+                    <h2 class="section-title">Driven by curiosity, focused on <span class="text-gradient">software excellence</span></h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-bio glass-card">
+                        <h3 class="bio-title">Hello! I'm Bhakti Tukadiya</h3>
+                        <p class="bio-text">
+                            I am a 5th semester Bachelor of Computer Applications (BCA) student with a strong foundation in core programming, web development, data structures, and database management systems.
+                        </p>
+                        <p class="bio-text">
+                            Having completed <strong>C, C++, C#, Java, PHP, HTML5, CSS3, JavaScript, Data Structures (DS), MySQL, and SQL*Plus</strong>, I am currently enhancing my portfolio by learning <strong>Python, Advanced Java (J2EE - Servlets, JSP, JDBC), and ASP.NET</strong> to build scalable, full-stack web applications.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-check-double highlight-icon"></i>
+                                <div>
+                                    <h4>Completed Core Stack (11 Technologies)</h4>
+                                    <p>Proficient in C, C++, C#, Core Java, PHP, HTML5, CSS3, JavaScript, DS, MySQL, and SQL*Plus.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-rocket highlight-icon"></i>
+                                <div>
+                                    <h4>Currently Upskilling (Advanced Stack)</h4>
+                                    <p>Actively learning Python scripting, Advanced Java (J2EE Servlets/JSP/JDBC), and ASP.NET Web apps.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bio-footer">
+                            <div class="signature">
+                                <span>Bhakti Tukadiya</span>
+                            </div>
+                            <button class="btn btn-primary" id="copy-email-btn" data-email="bhaktitukadiya233@gmail.com">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy Email Address</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-column">
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <h4>Web & Full-Stack</h4>
+                            <p>HTML5, CSS3, JavaScript (ES6+), PHP, ASP.NET (Learning), Advanced Java J2EE (Learning).</p>
+                        </div>
+
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-code"></i></div>
+                            <h4>Languages & OOP</h4>
+                            <p>C, C++, C#, Java (Core), Python (Learning), Data Structures (DS), OOP Principles.</p>
+                        </div>
+
+                        <div class="info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-database"></i></div>
+                            <h4>Databases & Tools</h4>
+                            <p>MySQL, SQL*Plus (Oracle SQL), Relational DB Design, Git, VS Code, Postman.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="skills section-padding" id="skills">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-heading"><i class="fa-solid fa-layer-group"></i> EXPERTISE MATRIX</span>
+                    <h2 class="section-title">Skills & <span class="text-gradient">Technology Matrix</span></h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <!-- Skills Category Tabs -->
+                <div class="skill-tabs">
+                    <button class="tab-btn active" data-tab="all">All Stack</button>
+                    <button class="tab-btn" data-tab="completed">Completed Technologies</button>
+                    <button class="tab-btn" data-tab="learning">Currently Learning 🚀</button>
+                    <button class="tab-btn" data-tab="db">Databases & DS</button>
+                </div>
+
+                <!-- Skill Cards Grid -->
+                <div class="skills-grid" id="skills-grid">
+
+                    <!-- Currently Learning 1: Python -->
+                    <div class="skill-card glass-card" data-category="learning">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-python skill-icon python"></i>
+                            <div>
+                                <h4 class="skill-name">Python Programming</h4>
+                                <span class="skill-level" style="background:rgba(234,179,8,0.2); color:#eab308;"><i class="fa-solid fa-spinner fa-spin"></i> Currently Learning</span>
+                            </div>
+                            <span class="skill-percent">82%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 82%; background: linear-gradient(135deg, #3776ab, #ffd343);"></div>
+                        </div>
+                        <p class="skill-desc">Scripting, automation, file handling, object-oriented Python, and web fundamentals.</p>
+                    </div>
+
+                    <!-- Currently Learning 2: Advanced Java J2EE -->
+                    <div class="skill-card glass-card" data-category="learning">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-java skill-icon" style="color:#f89820;"></i>
+                            <div>
+                                <h4 class="skill-name">Advanced Java (J2EE)</h4>
+                                <span class="skill-level" style="background:rgba(234,179,8,0.2); color:#eab308;"><i class="fa-solid fa-spinner fa-spin"></i> Currently Learning</span>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 80%; background: linear-gradient(135deg, #f89820, #5382a1);"></div>
+                        </div>
+                        <p class="skill-desc">Java Servlets, JSP (JavaServer Pages), JDBC database connectivity, and Web App MVC.</p>
+                    </div>
+
+                    <!-- Currently Learning 3: ASP.NET -->
+                    <div class="skill-card glass-card" data-category="learning">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-network-wired skill-icon" style="color:#512bd4;"></i>
+                            <div>
+                                <h4 class="skill-name">ASP.NET (.NET Web)</h4>
+                                <span class="skill-level" style="background:rgba(234,179,8,0.2); color:#eab308;"><i class="fa-solid fa-spinner fa-spin"></i> Currently Learning</span>
+                            </div>
+                            <span class="skill-percent">78%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 78%; background: linear-gradient(135deg, #512bd4, #00f0ff);"></div>
+                        </div>
+                        <p class="skill-desc">C# Web Forms / MVC architecture, Server controls, Web APIs, and SQL Server integration.</p>
+                    </div>
+
+                    <!-- Completed 1: HTML5 & CSS3 -->
+                    <div class="skill-card glass-card" data-category="completed">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-html5 skill-icon html"></i>
+                            <div>
+                                <h4 class="skill-name">HTML5 & CSS3</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">96%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 96%;"></div>
+                        </div>
+                        <p class="skill-desc">Semantic HTML5 tags, Flexbox, CSS Grid, Media queries, Animations, Glassmorphic UI.</p>
+                    </div>
+
+                    <!-- Completed 2: JavaScript -->
+                    <div class="skill-card glass-card" data-category="completed">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-js skill-icon js"></i>
+                            <div>
+                                <h4 class="skill-name">JavaScript (ES6+)</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 90%;"></div>
+                        </div>
+                        <p class="skill-desc">DOM manipulation, ES6 Async/Await, Events, Fetch API, LocalStorage state handling.</p>
+                    </div>
+
+                    <!-- Completed 3: PHP -->
+                    <div class="skill-card glass-card" data-category="completed">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-php skill-icon" style="color:#777bb4;"></i>
+                            <div>
+                                <h4 class="skill-name">PHP Server Scripting</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 88%;"></div>
+                        </div>
+                        <p class="skill-desc">Server-side web logic, form validation, Session management, MySQL database CRUD.</p>
+                    </div>
+
+                    <!-- Completed 4: C & C++ -->
+                    <div class="skill-card glass-card" data-category="completed">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-code skill-icon" style="color:#00599c;"></i>
+                            <div>
+                                <h4 class="skill-name">C & C++ Programming</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">92%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 92%;"></div>
+                        </div>
+                        <p class="skill-desc">Pointers, Memory management, Object-Oriented Programming (OOP), Data Structures implementation.</p>
+                    </div>
+
+                    <!-- Completed 5: C# -->
+                    <div class="skill-card glass-card" data-category="completed">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-hashtag skill-icon" style="color:#239120;"></i>
+                            <div>
+                                <h4 class="skill-name">C# (.NET Core)</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 88%;"></div>
+                        </div>
+                        <p class="skill-desc">Object-oriented C# syntax, classes, inheritance, interfaces, and file I/O operations.</p>
+                    </div>
+
+                    <!-- Completed 6: Java (Core) -->
+                    <div class="skill-card glass-card" data-category="completed">
+                        <div class="skill-head">
+                            <i class="fa-brands fa-java skill-icon" style="color:#e76f00;"></i>
+                            <div>
+                                <h4 class="skill-name">Core Java</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 90%;"></div>
+                        </div>
+                        <p class="skill-desc">OOP Principles, Exception handling, Multithreading, Java Collections Framework.</p>
+                    </div>
+
+                    <!-- DB & DS 1: Data Structures (DS) -->
+                    <div class="skill-card glass-card" data-category="db">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-diagram-project skill-icon" style="color:#a855f7;"></i>
+                            <div>
+                                <h4 class="skill-name">Data Structures (DS)</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 88%;"></div>
+                        </div>
+                        <p class="skill-desc">Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Sorting & Searching Algorithms.</p>
+                    </div>
+
+                    <!-- DB & DS 2: MySQL & SQL*Plus -->
+                    <div class="skill-card glass-card" data-category="db">
+                        <div class="skill-head">
+                            <i class="fa-solid fa-database skill-icon db"></i>
+                            <div>
+                                <h4 class="skill-name">MySQL & SQL*Plus (Oracle)</h4>
+                                <span class="skill-level">Completed / Mastered</span>
+                            </div>
+                            <span class="skill-percent">92%</span>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-bar-fill" style="width: 92%;"></div>
+                        </div>
+                        <p class="skill-desc">Relational Database Modeling, Complex SQL Queries, Joins, Triggers, Views, Normalization.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section class="projects section-padding" id="projects">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-heading"><i class="fa-solid fa-briefcase"></i> FEATURED SHOWCASE</span>
+                    <h2 class="section-title">Tech Stack & Academic <span class="text-gradient">Projects</span></h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <!-- Projects Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">PHP & Web Stack</button>
+                    <button class="filter-btn" data-filter="enterprise">J2EE & ASP.NET</button>
+                    <button class="filter-btn" data-filter="core">C++ & DS Core</button>
+                    <button class="filter-btn" data-filter="learning">Python Labs</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+
+                    <!-- Project Card 1: PHP & MySQL Academic Portal -->
+                    <div class="project-card glass-card" data-category="web">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-ai.jpg" alt="PHP & MySQL Academic Portal Preview" class="project-img">
+                            <div class="project-overlay">
+                                <button class="view-project-btn" data-project="1">
+                                    <i class="fa-solid fa-eye"></i> Quick Details
+                                </button>
+                            </div>
+                            <span class="project-badge">PHP & MySQL</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">HTML5/CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <h3 class="project-title">PHP & MySQL Academic Portal</h3>
+                            <p class="project-summary">
+                                Full-stack web system for managing BCA student records, course enrollment, attendance tracking, and MySQL authentication.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn-text open-modal-btn" data-project="1">
+                                    Learn More <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub Code" class="p-link"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="p-link demo-link" title="Live Preview"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: C++ & Data Structures Engine -->
+                    <div class="project-card glass-card" data-category="core">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-saas.jpg" alt="C++ Data Structures Engine" class="project-img">
+                            <div class="project-overlay">
+                                <button class="view-project-btn" data-project="2">
+                                    <i class="fa-solid fa-eye"></i> Quick Details
+                                </button>
+                            </div>
+                            <span class="project-badge">C++ & DS</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">C++</span>
+                                <span class="tag">Data Structures</span>
+                                <span class="tag">OOP</span>
+                                <span class="tag">Algorithms</span>
+                            </div>
+                            <h3 class="project-title">C++ Data Structures & Algorithm Engine</h3>
+                            <p class="project-summary">
+                                Interactive C++ program visualizing Stacks, Queues, Linked Lists, Binary Trees, and sorting algorithm benchmarking.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn-text open-modal-btn" data-project="2">
+                                    Learn More <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub Code" class="p-link"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="p-link demo-link" title="Live Preview"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3: Advanced Java (J2EE) & SQL*Plus -->
+                    <div class="project-card glass-card" data-category="enterprise">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-ecommerce.jpg" alt="J2EE & Oracle Web App" class="project-img">
+                            <div class="project-overlay">
+                                <button class="view-project-btn" data-project="3">
+                                    <i class="fa-solid fa-eye"></i> Quick Details
+                                </button>
+                            </div>
+                            <span class="project-badge" style="background:#f89820; color:#fff;">J2EE & SQL*Plus</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Advanced Java</span>
+                                <span class="tag">Servlets / JSP</span>
+                                <span class="tag">JDBC</span>
+                                <span class="tag">SQL*Plus</span>
+                            </div>
+                            <h3 class="project-title">J2EE Servlets & Oracle SQL*Plus System</h3>
+                            <p class="project-summary">
+                                Enterprise web app utilizing Java Servlets, JSP pages, and Oracle SQL*Plus database via JDBC connection pooling.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn-text open-modal-btn" data-project="3">
+                                    Learn More <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub Code" class="p-link"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="p-link demo-link" title="Live Preview"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 4: ASP.NET & C# Platform -->
+                    <div class="project-card glass-card" data-category="enterprise">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-ai.jpg" alt="ASP.NET C# Web Application" class="project-img">
+                            <div class="project-overlay">
+                                <button class="view-project-btn" data-project="4">
+                                    <i class="fa-solid fa-eye"></i> Quick Details
+                                </button>
+                            </div>
+                            <span class="project-badge" style="background:#512bd4; color:#fff;">ASP.NET & C#</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">ASP.NET</span>
+                                <span class="tag">C#</span>
+                                <span class="tag">SQL Server</span>
+                                <span class="tag">Web Forms</span>
+                            </div>
+                            <h3 class="project-title">ASP.NET & C# Web Application Portal</h3>
+                            <p class="project-summary">
+                                Interactive C# ASP.NET web app featuring server-side data controls, user authentication, and dynamic SQL backend handling.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn-text open-modal-btn" data-project="4">
+                                    Learn More <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub Code" class="p-link"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="p-link demo-link" title="Live Preview"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 5: Python Automation Toolkit -->
+                    <div class="project-card glass-card" data-category="learning">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-saas.jpg" alt="Python Automation Toolkit" class="project-img">
+                            <div class="project-overlay">
+                                <button class="view-project-btn" data-project="5">
+                                    <i class="fa-solid fa-eye"></i> Quick Details
+                                </button>
+                            </div>
+                            <span class="project-badge" style="background:#3776ab; color:#fff;">Python Lab</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Scripting</span>
+                                <span class="tag">Automation</span>
+                                <span class="tag">File I/O</span>
+                            </div>
+                            <h3 class="project-title">Python Academic Automation & Toolkit</h3>
+                            <p class="project-summary">
+                                Python automation suite designed to process student assignment files, parse datasets, and execute automated study routines.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn-text open-modal-btn" data-project="5">
+                                    Learn More <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub Code" class="p-link"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="p-link demo-link" title="Live Preview"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 6: Vanilla JS & CSS3 Dashboard -->
+                    <div class="project-card glass-card" data-category="web">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-ecommerce.jpg" alt="Vanilla JS Glassmorphic UI" class="project-img">
+                            <div class="project-overlay">
+                                <button class="view-project-btn" data-project="6">
+                                    <i class="fa-solid fa-eye"></i> Quick Details
+                                </button>
+                            </div>
+                            <span class="project-badge">HTML5/CSS3/JS</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3 Grid</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Canvas API</span>
+                            </div>
+                            <h3 class="project-title">Vanilla JS & CSS3 Interactive Dashboard</h3>
+                            <p class="project-summary">
+                                Responsive web portal with particle canvas graphics, theme customizer, local storage state saving, and smooth micro-interactions.
+                            </p>
+                            <div class="project-footer">
+                                <button class="btn-text open-modal-btn" data-project="6">
+                                    Learn More <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <div class="project-links">
+                                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub Code" class="p-link"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="p-link demo-link" title="Live Preview"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Academic Journey Section -->
+        <section class="experience section-padding" id="education">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-heading"><i class="fa-solid fa-graduation-cap"></i> ACADEMIC PATHWAY</span>
+                    <h2 class="section-title">BCA Degree & <span class="text-gradient">Timeline</span></h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> 2023 - PRESENT (5th SEMESTER)</div>
+                            <h3 class="role-title">Bachelor of Computer Applications (BCA)</h3>
+                            <h4 class="company-name">Undergraduate Degree — 5th Semester</h4>
+                            <p class="role-desc">
+                                Specialized training in Software Engineering, Web Scripting, Database Architectures, Data Structures, and Enterprise Application Development.
+                            </p>
+                            <ul class="role-highlights">
+                                <li><strong>Completed Languages:</strong> C, C++, C#, Java, PHP, HTML5, CSS3, JS, DS, MySQL, SQL*Plus.</li>
+                                <li><strong>Currently Learning:</strong> Python, Advanced Java (J2EE Servlets/JSP/JDBC), ASP.NET.</li>
+                                <li>Actively preparing for summer software engineering & web developer internships.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date"><i class="fa-regular fa-calendar"></i> HIGHER SECONDARY EDUCATION</div>
+                            <h3 class="role-title">Higher Secondary School Certificate (HSC)</h3>
+                            <h4 class="company-name">Computer Science & Science Stream</h4>
+                            <p class="role-desc">
+                                Completed high school with distinction in Mathematics, Computer Fundamentals, and Logic Building.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Focus & Career Goals Section -->
+        <section class="testimonials section-padding" id="goals">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-heading"><i class="fa-solid fa-bullseye"></i> TARGET GOALS</span>
+                    <h2 class="section-title">Learning & <span class="text-gradient">Career Roadmap</span></h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h4>Summer Internships</h4>
+                        <p>Actively applying for Web Development & Software Engineering internship opportunities to gain real industry exposure.</p>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h4>Full-Stack Mastery</h4>
+                        <p>Combining frontend expertise (HTML5/CSS3/JS) with Advanced Java (J2EE), ASP.NET, PHP, and Python backend systems.</p>
+                    </div>
+
+                    <div class="info-card glass-card">
+                        <div class="info-icon"><i class="fa-solid fa-code-pull-request"></i></div>
+                        <h4>Clean Architecture & DS</h4>
+                        <p>Continuous practice of Data Structures (DS), OOP principles, and building portfolio software projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-heading"><i class="fa-regular fa-paper-plane"></i> GET IN TOUCH</span>
+                    <h2 class="section-title">Let's connect & <span class="text-gradient">collaborate</span></h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Cards -->
+                    <div class="contact-info-col">
+                        <div class="contact-card glass-card">
+                            <div class="c-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <div>
+                                <span class="c-label">Direct Email</span>
+                                <h4 class="c-val">bhaktitukadiya233@gmail.com</h4>
+                            </div>
+                            <button class="copy-btn" data-copy="bhaktitukadiya233@gmail.com" title="Copy Email">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+
+                        <div class="contact-card glass-card">
+                            <div class="c-icon"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <span class="c-label">GitHub Profile</span>
+                                <h4 class="c-val">github.com/bhaktitukadiya</h4>
+                            </div>
+                            <a href="https://github.com/bhaktitukadiya" target="_blank" class="copy-btn" title="Visit GitHub">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-card glass-card">
+                            <div class="c-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div>
+                                <span class="c-label">LinkedIn</span>
+                                <h4 class="c-val">linkedin.com/in/tukadiya-bhakti</h4>
+                            </div>
+                            <a href="https://www.linkedin.com/in/tukadiya-bhakti-8853b73a0/" target="_blank" class="copy-btn" title="Visit LinkedIn">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-card glass-card">
+                            <div class="c-icon"><i class="fa-brands fa-instagram"></i></div>
+                            <div>
+                                <span class="c-label">Instagram</span>
+                                <h4 class="c-val">@bhakti__tukadiya</h4>
+                            </div>
+                            <a href="https://www.instagram.com/bhakti__tukadiya/" target="_blank" class="copy-btn" title="Visit Instagram">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="availability-card glass-card">
+                            <div class="avail-header">
+                                <span class="status-dot pulsating"></span>
+                                <h4>Current Status: Open for Internships & Roles</h4>
+                            </div>
+                            <p>I am seeking summer internships, entry-level web development opportunities, and collaborative student projects.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-col glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <h3 class="form-title">Send Me a Message</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name *</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-user input-icon"></i>
+                                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Your Email *</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-envelope input-icon"></i>
+                                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Purpose / Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-list-check input-icon"></i>
+                                    <select id="subject" name="subject">
+                                        <option value="Internship Opportunity">Internship Opportunity</option>
+                                        <option value="Web Development Project">Web Development Project Collaboration</option>
+                                        <option value="General Query">General Query / Networking</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message *</label>
+                                <div class="input-wrapper textarea-wrapper">
+                                    <i class="fa-regular fa-comment-dots input-icon"></i>
+                                    <textarea id="message" name="message" rows="5" placeholder="Feel free to reach out for internships, project collaboration, or networking..." required></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-text">BhaktiTukadiya.dev</span>
+                    </a>
+                    <p class="footer-tagline">BCA 5th Semester Student | Software & Web Developer</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer-clock glass-card">
+                    <i class="fa-regular fa-clock"></i>
+                    <span id="local-time">--:--:--</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Bhakti Tukadiya. Built with HTML, CSS & JavaScript.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/bhaktitukadiya" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/tukadiya-bhakti-8853b73a0/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/bhakti__tukadiya/" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://x.com/bhakti_64" target="_blank" title="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Project Detail Modal -->
+    <div class="modal" id="project-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Modal -->
+    <div class="modal" id="resume-modal" aria-hidden="true">
+        <div class="modal-overlay" id="resume-modal-overlay"></div>
+        <div class="modal-content glass-card resume-modal-content">
+            <button class="modal-close" id="resume-modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="resume-modal-header">
+                <h2><i class="fa-solid fa-file-pdf"></i> Bhakti Tukadiya — Curriculum Vitae</h2>
+                <a href="#" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Resume</a>
+            </div>
+            <div class="resume-preview-box">
+                <div class="resume-sheet">
+                    <h3>Bhakti Tukadiya</h3>
+                    <p class="r-subtitle">BCA 5th Semester Student | Software & Web Developer</p>
+                    <hr>
+                    <h4>Education</h4>
+                    <p><strong>Bachelor of Computer Applications (BCA)</strong> — Currently in 5th Semester</p>
+
+                    <h4>Completed Technologies (11 Stack)</h4>
+                    <p><strong>Languages & Core:</strong> C, C++, C#, Java (Core), Data Structures (DS)</p>
+                    <p><strong>Web Development:</strong> PHP, HTML5, CSS3, JavaScript (ES6+)</p>
+                    <p><strong>Databases:</strong> MySQL, SQL*Plus (Oracle SQL)</p>
+
+                    <h4>Currently Learning Stack</h4>
+                    <p><strong>Advanced Web & Tech:</strong> Python, Advanced Java (J2EE - Servlets/JSP/JDBC), ASP.NET</p>
+
+                    <h4>Featured Project Showcase</h4>
+                    <ul>
+                        <li>PHP & MySQL Academic Management Portal</li>
+                        <li>C++ Data Structures & Algorithm Engine</li>
+                        <li>Advanced Java (J2EE) & Oracle SQL*Plus System</li>
+                        <li>ASP.NET & C# Web Application Platform</li>
+                        <li>Python Academic Automation & Task Toolkit</li>
+                        <li>Vanilla JS & CSS3 Interactive Dashboard</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
